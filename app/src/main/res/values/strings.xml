@@ -1,0 +1,149 @@
+<resources>
+    <string name="app_name">Rest &amp; Sip</string>
+    <string name="app_subtitle">Simple eye breaks &amp; daily water reminders</string>
+
+    <!-- Bottom navigation -->
+    <string name="nav_home">Home</string>
+    <string name="nav_history">History</string>
+    <string name="nav_settings">Settings</string>
+
+    <!-- Generic states -->
+    <string name="status_on">ON</string>
+    <string name="status_off">OFF</string>
+    <string name="save">Save</string>
+    <string name="cancel">Cancel</string>
+    <string name="close">Close</string>
+    <string name="apply">Apply</string>
+    <string name="today">Today</string>
+    <string name="yesterday">Yesterday</string>
+
+    <!-- Permissions banner on Home -->
+    <string name="notif_permission_title">Turn on notifications</string>
+    <string name="notif_permission_body">Allow notifications so we can gently remind you to rest your eyes and drink water.</string>
+    <string name="notif_permission_button">Allow</string>
+
+    <!-- Feature A: Screen-On Break Reminder -->
+    <string name="screen_break_title">Eye Break Reminder</string>
+    <string name="screen_break_subtitle">Alerts after continuous screen-on time</string>
+    <string name="screen_break_off_hint">Turn ON to track uninterrupted screen time and remind your eyes to rest.</string>
+    <string name="screen_break_paused_hint">Timer paused while screen is off. It resets automatically every time you lock your phone.</string>
+    <string name="screen_break_limit_label">Break after</string>
+    <string name="screen_break_elapsed_fmt">%1$s of %2$s</string>
+    <string name="screen_break_due_title">Time for a short break!</string>
+    <string name="screen_break_due_body">Look away from the screen and rest your eyes for a moment.</string>
+    <string name="action_took_break">Dismiss / Took a Break</string>
+    <string name="screen_break_today_count">Breaks taken today: %1$d</string>
+
+    <!-- Intervals -->
+    <string name="interval_30_min">30 min</string>
+    <string name="interval_1_hr">1 hour</string>
+    <string name="interval_2_hr">2 hours</string>
+    <string name="unit_ml">%1$d ml</string>
+    <string name="unit_liters_fmt">%.1f L</string>
+
+    <!-- Feature B: Daily Water Intake Reminder & Tracker -->
+    <string name="water_title">Daily Water Tracker</string>
+    <string name="water_subtitle">Friendly reminders &amp; easy daily progress</string>
+    <string name="water_progress_of">of %1$s</string>
+    <string name="water_cups_today">%1$d cups today</string>
+    <string name="water_goal_met">Daily goal reached! Well done.</string>
+    <string name="water_remaining_fmt">%1$s left to reach today\'s goal</string>
+    <string name="action_i_drank_water">I Drank Water</string>
+    <string name="action_i_drank_water_amount">I Drank Water (+%1$d ml)</string>
+    <string name="action_undo_last">Undo last cup</string>
+    <string name="water_target_label">Daily target</string>
+    <string name="water_interval_label">Remind every</string>
+    <string name="water_cup_size_label">Cup size</string>
+    <string name="water_reminder_off_hint">Reminders are OFF. Turn ON for gentle alerts, or still tap the button to track.</string>
+    <string name="water_midnight_note">Resets automatically at midnight.</string>
+
+    <!-- Notifications -->
+    <string name="notif_channel_monitor_name">Screen-On Timer Status</string>
+    <string name="notif_channel_monitor_desc">Shows a quiet notification while uninterrupted screen-on monitoring is active.</string>
+    <string name="notif_channel_break_name">Eye Break Reminders</string>
+    <string name="notif_channel_break_desc">Reminds you to rest your eyes after continuous screen use.</string>
+    <string name="notif_channel_water_name">Water Intake Reminders</string>
+    <string name="notif_channel_water_desc">Reminds you to drink water regularly throughout the day.</string>
+
+    <string name="notif_monitor_title">Eye break monitor is active</string>
+    <string name="notif_monitor_body">Continuous screen time: %1$d min / %2$d min</string>
+    <string name="notif_break_title">Time to rest your eyes</string>
+    <string name="notif_break_body">You should take a little break and rest your eyes. Your screen has been on continuously for %1$d minutes.</string>
+    <string name="notif_water_title">Time to drink water</string>
+    <string name="notif_water_body">Please have a glass of water (%1$d ml) to stay comfortably hydrated.</string>
+
+    <!-- History screen -->
+    <string name="history_title">History &amp; Streaks</string>
+    <string name="history_water_streak">Water Streak</string>
+    <string name="history_break_streak">Break Streak</string>
+    <string name="history_days_fmt">%1$d days</string>
+    <string name="history_day_singular">1 day</string>
+    <string name="history_local_banner_title">Offline history active</string>
+    <string name="history_local_banner_body">Recent days are saved right on your phone. Sign in from Settings anytime for cloud backup and full history.</string>
+    <string name="history_cloud_synced_badge">Backed up</string>
+    <string name="history_local_only_badge">On device</string>
+    <string name="history_empty_title">No days recorded yet</string>
+    <string name="history_empty_body">Drink a cup of water or take a screen break today and your daily progress will appear here.</string>
+    <string name="history_row_water_fmt">%1$s / %2$s (%3$d cups)</string>
+    <string name="history_row_breaks_fmt">%1$d breaks taken</string>
+    <string name="history_goal_complete">Goal met</string>
+    <string name="history_in_progress">In progress</string>
+
+    <!-- Settings screen -->
+    <string name="settings_title">Settings</string>
+    <string name="settings_section_appearance">Appearance &amp; Language</string>
+    <string name="settings_theme_label">Theme</string>
+    <string name="theme_system">System</string>
+    <string name="theme_light">Light</string>
+    <string name="theme_dark">Dark</string>
+    <string name="settings_language_label">Language</string>
+    <string name="lang_english">English</string>
+    <string name="lang_bangla">বাংলা</string>
+
+    <string name="settings_section_account">Account &amp; Personal Goals (Optional)</string>
+    <string name="account_offline_title">No login required</string>
+    <string name="account_offline_body">All reminders work 100% offline. Sign in to save history online and get age &amp; weight suggestions.</string>
+    <string name="account_sign_in_google">Sign in with Google</string>
+    <string name="account_set_local_profile">Add Age &amp; Weight (Offline)</string>
+    <string name="account_edit_profile">Edit Age &amp; Weight</string>
+    <string name="account_sign_out">Sign out</string>
+    <string name="account_sync_now">Sync now</string>
+    <string name="account_profile_summary_fmt">Age: %1$d yrs • Weight: %2$d kg</string>
+    <string name="account_firebase_note">Cloud sync activates automatically once google-services.json is added. Offline profile &amp; recommendations work right now.</string>
+    <string name="account_last_synced_fmt">Last synced: %1$s</string>
+    <string name="account_not_synced_yet">Waiting for next sync</string>
+    <string name="account_signed_in_local_label">Local profile saved</string>
+    <string name="account_signed_in_cloud_label">Cloud backup enabled</string>
+    <string name="sync_message_success">Cloud sync finished.</string>
+    <string name="sync_message_offline_mode">Saved locally. Add Firebase config for cloud sync.</string>
+    <string name="sync_message_failed">Could not sync right now. Saved safely offline.</string>
+
+    <!-- Profile setup dialog -->
+    <string name="profile_dialog_title">Your Basic Profile</string>
+    <string name="profile_dialog_body">Enter your age and weight so we can gently suggest a daily water target and screen break interval.</string>
+    <string name="profile_age_label">Age (years)</string>
+    <string name="profile_weight_label">Weight (kg)</string>
+    <string name="profile_validation_error">Please enter a valid age (10–120) and weight (25–250 kg).</string>
+    <string name="profile_suggestion_title">Suggested for you</string>
+    <string name="profile_suggestion_water_fmt">Water target: %1$s per day</string>
+    <string name="profile_suggestion_water_raw_fmt">(~%.1f L based on weight, adjusted to 3.0–5.0 L presets)</string>
+    <string name="profile_suggestion_break_fmt">Eye break: every %1$d minutes</string>
+    <string name="profile_suggestion_apply_btn">Save &amp; Apply Suggestions</string>
+    <string name="profile_save_only_btn">Save Profile Only</string>
+
+    <!-- Reliability & permissions -->
+    <string name="settings_section_reliability">Reliability &amp; Permissions</string>
+    <string name="battery_opt_title">Battery Optimization</string>
+    <string name="battery_opt_granted">Unrestricted — reminders stay reliable in the background.</string>
+    <string name="battery_opt_needed">Allow unrestricted battery use so screen-on tracking and water reminders are not stopped by your phone.</string>
+    <string name="battery_opt_button">Turn Off Optimization</string>
+    <string name="battery_opt_done_button">Open Battery Settings</string>
+
+    <string name="notif_status_title">Notification Permission</string>
+    <string name="notif_status_granted">Allowed — you will receive friendly break and water alerts.</string>
+    <string name="notif_status_denied">Blocked — turn on notifications so reminders can appear.</string>
+    <string name="notif_status_button">Enable Notifications</string>
+
+    <string name="settings_reboot_note">Active reminders automatically resume after you restart your phone.</string>
+    <string name="settings_version_fmt">Version %1$s</string>
+</resources>

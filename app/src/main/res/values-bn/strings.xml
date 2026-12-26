@@ -1,0 +1,149 @@
+<resources>
+    <string name="app_name">বিশ্রাম ও পানি</string>
+    <string name="app_subtitle">সহজ চোখের বিশ্রাম ও দৈনিক পানির রিমাইন্ডার</string>
+
+    <!-- Bottom navigation -->
+    <string name="nav_home">হোম</string>
+    <string name="nav_history">ইতিহাস</string>
+    <string name="nav_settings">সেটিংস</string>
+
+    <!-- Generic states -->
+    <string name="status_on">চালু</string>
+    <string name="status_off">বন্ধ</string>
+    <string name="save">সংরক্ষণ</string>
+    <string name="cancel">বাতিল</string>
+    <string name="close">বন্ধ করুন</string>
+    <string name="apply">প্রয়োগ করুন</string>
+    <string name="today">আজ</string>
+    <string name="yesterday">গতকাল</string>
+
+    <!-- Permissions banner on Home -->
+    <string name="notif_permission_title">নোটিফিকেশন চালু করুন</string>
+    <string name="notif_permission_body">চোখ বিশ্রাম ও পানি পানের বন্ধুত্বপূর্ণ রিমাইন্ডার পেতে নোটিফিকেশন অনুমতি দিন।</string>
+    <string name="notif_permission_button">অনুমতি দিন</string>
+
+    <!-- Feature A: Screen-On Break Reminder -->
+    <string name="screen_break_title">চোখের বিশ্রাম রিমাইন্ডার</string>
+    <string name="screen_break_subtitle">টানা স্ক্রিন চালু থাকলে সতর্কবার্তা দেবে</string>
+    <string name="screen_break_off_hint">টানা স্ক্রিন সময় গণনা করতে ও চোখ বিশ্রামের রিমাইন্ডার পেতে চালু করুন।</string>
+    <string name="screen_break_paused_hint">স্ক্রিন বন্ধ থাকায় সময় থেমে আছে। ফোন লক করলে সময় আবার শূন্য থেকে শুরু হবে।</string>
+    <string name="screen_break_limit_label">বিরতির সময়</string>
+    <string name="screen_break_elapsed_fmt">%1$s / %2$s</string>
+    <string name="screen_break_due_title">এখন একটু বিশ্রামের সময়!</string>
+    <string name="screen_break_due_body">স্ক্রিন থেকে চোখ সরিয়ে কিছুক্ষণ দূরে তাকান ও চোখ বিশ্রাম দিন।</string>
+    <string name="action_took_break">বন্ধ / বিরতি নিয়েছি</string>
+    <string name="screen_break_today_count">আজকের বিরতি: %1$d বার</string>
+
+    <!-- Intervals -->
+    <string name="interval_30_min">৩০ মি.</string>
+    <string name="interval_1_hr">১ ঘণ্টা</string>
+    <string name="interval_2_hr">২ ঘণ্টা</string>
+    <string name="unit_ml">%1$d মি.লি.</string>
+    <string name="unit_liters_fmt">%.1f লি.</string>
+
+    <!-- Feature B: Daily Water Intake Reminder & Tracker -->
+    <string name="water_title">দৈনিক পানি ট্র্যাকার</string>
+    <string name="water_subtitle">সহজ রিমাইন্ডার ও প্রতিদিনের অগ্রগতি</string>
+    <string name="water_progress_of">মোট লক্ষ্য %1$s</string>
+    <string name="water_cups_today">আজ %1$d গ্লাস</string>
+    <string name="water_goal_met">আজকের লক্ষ্য পূরণ হয়েছে! দারুণ!</string>
+    <string name="water_remaining_fmt">আজকের লক্ষ্যে পৌঁছাতে আরও %1$s বাকি</string>
+    <string name="action_i_drank_water">পানি পান করেছি</string>
+    <string name="action_i_drank_water_amount">পানি পান করেছি (+%1$d মি.লি.)</string>
+    <string name="action_undo_last">শেষেরটি বাতিল করুন</string>
+    <string name="water_target_label">দৈনিক লক্ষ্য</string>
+    <string name="water_interval_label">রিমাইন্ডার বিরতি</string>
+    <string name="water_cup_size_label">গ্লাসের মাপ</string>
+    <string name="water_reminder_off_hint">রিমাইন্ডার বন্ধ আছে। অ্যালার্ট পেতে চালু করুন অথবা সরাসরি বোতামে চাপ দিয়ে হিসাব রাখুন।</string>
+    <string name="water_midnight_note">রাত ১২টায় হিসাব স্বয়ংক্রিয়ভাবে নতুন করে শুরু হবে।</string>
+
+    <!-- Notifications -->
+    <string name="notif_channel_monitor_name">স্ক্রিন-অন টাইমার স্ট্যাটাস</string>
+    <string name="notif_channel_monitor_desc">টানা স্ক্রিন সময় গণনা চলাকালীন নীরব নোটিফিকেশন দেখায়।</string>
+    <string name="notif_channel_break_name">চোখের বিশ্রাম রিমাইন্ডার</string>
+    <string name="notif_channel_break_desc">টানা স্ক্রিন ব্যবহারের পর চোখ বিশ্রাম নেওয়ার কথা মনে করায়।</string>
+    <string name="notif_channel_water_name">পানি পানের রিমাইন্ডার</string>
+    <string name="notif_channel_water_desc">সারাদিন নিয়মিত পানি পান করার কথা মনে করায়।</string>
+
+    <string name="notif_monitor_title">চোখের বিশ্রাম মনিটর চালু আছে</string>
+    <string name="notif_monitor_body">টানা স্ক্রিন সময়: %1$d মি. / %2$d মি.</string>
+    <string name="notif_break_title">চোখ বিশ্রামের সময় হয়েছে</string>
+    <string name="notif_break_body">আপনার একটু বিরতি নিয়ে চোখ বিশ্রাম দেওয়া উচিত। টানা %1$d মিনিট স্ক্রিন চালু আছে।</string>
+    <string name="notif_water_title">পানি পান করার সময় হয়েছে</string>
+    <string name="notif_water_body">সুস্থ ও সতেজ থাকতে এখন এক গ্লাস (%1$d মি.লি.) পানি পান করুন।</string>
+
+    <!-- History screen -->
+    <string name="history_title">ইতিহাস ও ধারাবাহিকতা</string>
+    <string name="history_water_streak">পানির ধারা</string>
+    <string name="history_break_streak">বিরতির ধারা</string>
+    <string name="history_days_fmt">%1$d দিন</string>
+    <string name="history_day_singular">১ দিন</string>
+    <string name="history_local_banner_title">অফলাইন ইতিহাস সক্রিয়</string>
+    <string name="history_local_banner_body">সাম্প্রতিক দিনের তথ্য ফোনেই সংরক্ষিত আছে। ক্লাউড ব্যাকআপ ও পূর্ণ ইতিহাসের জন্য সেটিংস থেকে সাইন-ইন করতে পারেন।</string>
+    <string name="history_cloud_synced_badge">ব্যাকআপ হয়েছে</string>
+    <string name="history_local_only_badge">ফোনে সংরক্ষিত</string>
+    <string name="history_empty_title">এখনও কোনো তথ্য নেই</string>
+    <string name="history_empty_body">আজ পানি পান করুন অথবা স্ক্রিন বিরতি নিন — আপনার প্রতিদিনের তালিকা এখানে দেখা যাবে।</string>
+    <string name="history_row_water_fmt">%1$s / %2$s (%3$d গ্লাস)</string>
+    <string name="history_row_breaks_fmt">%1$d বার বিরতি</string>
+    <string name="history_goal_complete">লক্ষ্য পূরণ</string>
+    <string name="history_in_progress">চলমান</string>
+
+    <!-- Settings screen -->
+    <string name="settings_title">সেটিংস</string>
+    <string name="settings_section_appearance">থিম ও ভাষা</string>
+    <string name="settings_theme_label">থিম</string>
+    <string name="theme_system">সিস্টেম</string>
+    <string name="theme_light">হালকা</string>
+    <string name="theme_dark">গাঢ়</string>
+    <string name="settings_language_label">ভাষা</string>
+    <string name="lang_english">English</string>
+    <string name="lang_bangla">বাংলা</string>
+
+    <string name="settings_section_account">অ্যাকাউন্ট ও ব্যক্তিগত লক্ষ্য (ঐচ্ছিক)</string>
+    <string name="account_offline_title">লগইন বাধ্যতামূলক নয়</string>
+    <string name="account_offline_body">সব রিমাইন্ডার সম্পূর্ণ অফলাইনে কাজ করে। অনলাইন ব্যাকআপ এবং বয়স ও ওজন অনুযায়ী পরামর্শ পেতে সাইন-ইন করুন।</string>
+    <string name="account_sign_in_google">Google দিয়ে সাইন-ইন</string>
+    <string name="account_set_local_profile">বয়স ও ওজন যোগ করুন (অফলাইন)</string>
+    <string name="account_edit_profile">বয়স ও ওজন পরিবর্তন</string>
+    <string name="account_sign_out">সাইন-আউট</string>
+    <string name="account_sync_now">এখন সিঙ্ক করুন</string>
+    <string name="account_profile_summary_fmt">বয়স: %1$d বছর • ওজন: %2$d কেজি</string>
+    <string name="account_firebase_note">google-services.json যোগ করলেই ক্লাউড সিঙ্ক চালু হবে। অফলাইন প্রোফাইল ও পরামর্শ এখনই কাজ করছে।</string>
+    <string name="account_last_synced_fmt">সর্বশেষ সিঙ্ক: %1$s</string>
+    <string name="account_not_synced_yet">পরবর্তী সিঙ্কের অপেক্ষায়</string>
+    <string name="account_signed_in_local_label">অফলাইন প্রোফাইল সংরক্ষিত</string>
+    <string name="account_signed_in_cloud_label">ক্লাউড ব্যাকআপ চালু</string>
+    <string name="sync_message_success">ক্লাউড সিঙ্ক সম্পন্ন হয়েছে।</string>
+    <string name="sync_message_offline_mode">ফোনে সংরক্ষিত হয়েছে। ক্লাউড সিঙ্কের জন্য Firebase যোগ করুন।</string>
+    <string name="sync_message_failed">এখন সিঙ্ক করা যায়নি। তথ্য ফোনে নিরাপদ আছে।</string>
+
+    <!-- Profile setup dialog -->
+    <string name="profile_dialog_title">আপনার সাধারণ প্রোফাইল</string>
+    <string name="profile_dialog_body">বয়স ও ওজন লিখুন — আমরা দৈনিক পানির লক্ষ্য ও স্ক্রিন বিরতির সময় প্রস্তাব করব।</string>
+    <string name="profile_age_label">বয়স (বছর)</string>
+    <string name="profile_weight_label">ওজন (কেজি)</string>
+    <string name="profile_validation_error">দয়া করে সঠিক বয়স (১০–১২০) এবং ওজন (২৫–২৫০ কেজি) দিন।</string>
+    <string name="profile_suggestion_title">আপনার জন্য প্রস্তাবিত</string>
+    <string name="profile_suggestion_water_fmt">পানির লক্ষ্য: প্রতিদিন %1$s</string>
+    <string name="profile_suggestion_water_raw_fmt">(ওজন অনুযায়ী প্রায় %.1f লি., ৩.০–৫.০ লি. সীমার মধ্যে সামঞ্জস্য করা)</string>
+    <string name="profile_suggestion_break_fmt">চোখের বিরতি: প্রতি %1$d মিনিট পর</string>
+    <string name="profile_suggestion_apply_btn">সংরক্ষণ ও প্রয়োগ করুন</string>
+    <string name="profile_save_only_btn">শুধু প্রোফাইল সংরক্ষণ</string>
+
+    <!-- Reliability & permissions -->
+    <string name="settings_section_reliability">নির্ভরযোগ্যতা ও অনুমতি</string>
+    <string name="battery_opt_title">ব্যাটারি অপ্টিমাইজেশন</string>
+    <string name="battery_opt_granted">বাধাহীন — ব্যাকগ্রাউন্ডে রিমাইন্ডার ঠিকমতো কাজ করবে।</string>
+    <string name="battery_opt_needed">ফোন যেন স্ক্রিন মনিটরিং ও পানির রিমাইন্ডার বন্ধ না করে, তাই ব্যাটারি সীমাবদ্ধতা বন্ধ করুন।</string>
+    <string name="battery_opt_button">অপ্টিমাইজেশন বন্ধ করুন</string>
+    <string name="battery_opt_done_button">ব্যাটারি সেটিংস খুলুন</string>
+
+    <string name="notif_status_title">নোটিফিকেশন অনুমতি</string>
+    <string name="notif_status_granted">চালু — আপনি বিরতি ও পানির অ্যালার্ট পাবেন।</string>
+    <string name="notif_status_denied">বন্ধ — রিমাইন্ডার দেখতে নোটিফিকেশন চালু করুন।</string>
+    <string name="notif_status_button">নোটিফিকেশন চালু করুন</string>
+
+    <string name="settings_reboot_note">ফোন রিস্টার্ট করলেও চালু থাকা রিমাইন্ডার স্বয়ংক্রিয়ভাবে আবার শুরু হবে।</string>
+    <string name="settings_version_fmt">সংস্করণ %1$s</string>
+</resources>
